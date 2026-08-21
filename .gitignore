@@ -1,0 +1,11 @@
+# Binaries and build files
+logger
+logger_app
+*.o
+*.out
+
+# Logs
+logs.txt
+
+# OS metadata
+.DS_Store
